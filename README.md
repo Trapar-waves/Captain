@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/captain
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/captain)
@@ -7,13 +11,11 @@
 ![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/Trapar-waves/Captain/release.yml)
 ![Renovate](https://img.shields.io/badge/renovate-enabled-blue)
 
----
-
 [中文](./readme/README-CN.md) | [日本語](./readme/README-JP.md) | [Русский язык](./readme/README-RU.md)
 
-> A template management tool for organizing and listing various project templates. It provides a unified registry of Trapar Waves template packages with metadata, enabling quick discovery and selection of templates for CLI, React, Vue, LLM, and more.
+> Template registry that feeds the Trapar Waves CLI with every template's name and description.
 
-![Captain hero](assets/readme/hero.svg)
+![Captain](assets/readme/hero.svg)
 
 ![Features](assets/readme/headers/features.svg)
 
@@ -36,26 +38,14 @@ See the [package.json](./package.json) for a full list of dependencies.
 
 ![Getting Started](assets/readme/headers/getting-started.svg)
 
-## Prerequisites
+### Prerequisites
 
-- Node.js (>= 18.x recommended)
-- Package manager (npm, yarn, or pnpm)
+- Node.js >= 24
+- pnpm, npm, or bun
 
 ### Installation
 
 Install the package as a dependency in your project:
-
-```bash
-npm install @trapar-waves/captain
-```
-
-Or with yarn:
-
-```bash
-yarn add @trapar-waves/captain
-```
-
-Or with pnpm:
 
 ```bash
 pnpm add @trapar-waves/captain
@@ -86,19 +76,28 @@ console.log(createList);
 └── package.json          # Project dependencies and scripts
 ```
 
-![Supported Templates](assets/readme/headers/supported-templates.svg)
+## 🧹 Checklist
 
-| Template                               | Description                                  |
-| -------------------------------------- | -------------------------------------------- |
-| `@trapar-waves/cli-template`           | CLI development template                     |
-| `@trapar-waves/llm-template`           | LLM project template                         |
-| `@trapar-waves/react-antd-pro`         | React + Ant Design Pro enterprise app        |
-| `@trapar-waves/react-mantine-tailwind` | React + Mantine + Tailwind UI                |
-| `@trapar-waves/react-tailwind`         | React + Tailwind starter                     |
-| `@trapar-waves/react-tanstack`         | React + TanStack Query/Router                |
-| `@trapar-waves/react-three-maplibre`   | 3D map visualization (Three.js + MapLibre)   |
-| `@trapar-waves/react-visgl-maplibre`   | Geospatial 3D rendering (Deck.gl + MapLibre) |
-| `@trapar-waves/vue-tailwind`           | Vue 3 + Tailwind starter                     |
+- [ ] Update `name` and `description` in `package.json`
+- [ ] Replace the page title and favicon
+- [ ] Change the copyright holder in `LICENSE`
+- [ ] Delete `release.yml` (it publishes to npm) and any `pages.yml` you do not need
+- [ ] Set `BASE_PATH` when deploying under a sub-path
+- [ ] Remove the demo data
+
+## 🧭 Which template?
+
+| Template | Description |
+|---|---|
+| `@trapar-waves/cli-template` | TypeScript CLI starter with tsup, consola, and picocolors — bundling, logging, and colorized output ready to go. |
+| `@trapar-waves/vue-tailwind` | Minimal Vue 3 + Tailwind CSS 4 starter built on Rsbuild. |
+| `@trapar-waves/llm-template` | LLM app starter with the Vercel AI SDK, Zod validation, and Vitest — typed, tested, and ready for production. |
+| `@trapar-waves/react-antd-pro` | Enterprise React admin template with Ant Design Pro, TanStack Query, and Rsbuild. |
+| `@trapar-waves/react-mantine-tailwind` | React template pairing Mantine components with Tailwind CSS utilities. |
+| `@trapar-waves/react-tailwind` | Minimal React 19 + Tailwind CSS 4 starter built on Rsbuild, TypeScript, and Iconify. |
+| `@trapar-waves/react-tanstack` | Type-safe React template with TanStack Router, TanStack Query, and Tailwind CSS. |
+| `@trapar-waves/react-three-maplibre` | 3D map template combining React Three Fiber, MapLibre, and AntV L7. |
+| `@trapar-waves/react-visgl-maplibre` | Geospatial 3D template with Deck.gl overlays on MapLibre. |
 
 ![Contributing](assets/readme/headers/contributing.svg)
 
@@ -121,5 +120,11 @@ MIT License © 2025 Trapar Waves
 
 ## 🔗 Links
 
-- **Repository:** [https://github.com/Trapar-waves/Captain](https://github.com/Trapar-waves/Captain)
-- **Issues:** [https://github.com/Trapar-waves/Captain/issues](https://github.com/Trapar-waves/Captain/issues)
+- **Repository:** https://github.com/Trapar-waves/Captain
+- **Issues:** https://github.com/Trapar-waves/Captain/issues
+- **Website:** https://trapar-waves.github.io/website/
+- **Docs:** https://trapar-waves.github.io/website/docs/
+
+---
+
+Named after the trapar waves of Eureka Seven — we just build templates that ride them.

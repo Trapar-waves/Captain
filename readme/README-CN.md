@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/captain
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/captain)
@@ -11,9 +15,9 @@
 
 [English](../README.md) | [日本語](./README-JP.md) | [Русский язык](./README-RU.md)
 
-> 一个模板管理工具，用于组织和列出各种项目模板。它提供了 Trapar Waves 模板包的统一注册表及元数据，方便快速发现和选择 CLI、React、Vue、LLM 等模板。
+> 为 Trapar Waves CLI 提供每个模板名称与描述的模板注册库。
 
-![Captain hero](../assets/readme/hero.svg)
+![Captain](../assets/readme/hero.svg)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -86,19 +90,28 @@ console.log(createList);
 └── package.json          # 项目依赖和脚本
 ```
 
-![Supported Templates](../assets/readme/headers/supported-templates.svg)
+## 🧹 使用清单
 
-| 模板                                   | 描述                                   |
-| -------------------------------------- | -------------------------------------- |
-| `@trapar-waves/cli-template`           | CLI 开发模板                           |
-| `@trapar-waves/llm-template`           | LLM 项目模板                           |
-| `@trapar-waves/react-antd-pro`         | React + Ant Design Pro 企业应用        |
-| `@trapar-waves/react-mantine-tailwind` | React + Mantine + Tailwind UI          |
-| `@trapar-waves/react-tailwind`         | React + Tailwind 入门模板              |
-| `@trapar-waves/react-tanstack`         | React + TanStack Query/Router          |
-| `@trapar-waves/react-three-maplibre`   | 3D 地图可视化（Three.js + MapLibre）   |
-| `@trapar-waves/react-visgl-maplibre`   | 地理空间 3D 渲染（Deck.gl + MapLibre） |
-| `@trapar-waves/vue-tailwind`           | Vue 3 + Tailwind 入门模板              |
+- [ ] 修改 `package.json` 的 `name` 与 `description`
+- [ ] 替换页面标题与 favicon
+- [ ] 修改 `LICENSE` 中的版权持有人
+- [ ] 删除 `release.yml`（会发布到 npm）与不需要的 `pages.yml`
+- [ ] 部署到子路径时设置 `BASE_PATH`
+- [ ] 清掉示例数据
+
+## 🧭 选哪个
+
+| 模板 | 适用场景 |
+|---|---|
+| `@trapar-waves/cli-template` | 需要带打包与彩色日志的 Node CLI |
+| `@trapar-waves/vue-tailwind` | 需要最小的 Vue 3 基座 |
+| `@trapar-waves/llm-template` | 需要带测试的类型化 AI 应用 |
+| `@trapar-waves/react-antd-pro` | 需要企业级中后台骨架 |
+| `@trapar-waves/react-mantine-tailwind` | 需要现成的 Mantine 组件与 Tailwind 工具类 |
+| `@trapar-waves/react-tailwind` | 需要最小的 React + Tailwind 基座 |
+| `@trapar-waves/react-tanstack` | 需要类型安全路由与服务端状态缓存 |
+| `@trapar-waves/react-three-maplibre` | 需要基于 MapLibre 的 3D 地图 |
+| `@trapar-waves/react-visgl-maplibre` | 需要 Deck.gl 大规模地理可视化 |
 
 ![Contributing](../assets/readme/headers/contributing.svg)
 
@@ -116,10 +129,16 @@ MIT License © 2025 Trapar Waves
 
 ## 👤 作者
 
-- **Rikka：** [admin@rikka.cc](mailto:admin@rikka.cc)
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
 - **GitHub 主页：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
 ## 🔗 链接
 
-- **仓库：** [https://github.com/Trapar-waves/Captain](https://github.com/Trapar-waves/Captain)
-- **Issues：** [https://github.com/Trapar-waves/Captain/issues](https://github.com/Trapar-waves/Captain/issues)
+- **仓库：** https://github.com/Trapar-waves/Captain
+- **问题：** https://github.com/Trapar-waves/Captain/issues
+- **网站：** https://trapar-waves.github.io/website/
+- **文档：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名字取自《交响诗篇》中的 trapar 波——我们只是造一些能乘上它们的模板。

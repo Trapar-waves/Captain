@@ -3,14 +3,14 @@
   "type": "module",
   "version": "2.0.2",
   "packageManager": "pnpm@12.28.0",
-  "description": "A template management tool for organizing and listing various project templates.",
+  "description": "Template registry that feeds the Trapar Waves CLI with every template's name and description.",
   "author": {
-    "email": "admin@rikka.cc",
     "name": "Rikka",
+    "email": "admin@rikka.cc",
     "url": "https://github.com/Muromi-Rikka"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Trapar-waves/Captain",
+  "homepage": "https://trapar-waves.github.io/website/templates/captain/",
   "repository": {
     "type": "git",
     "url": "https://github.com/Trapar-waves/Captain"

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/captain
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/captain)
@@ -11,9 +15,9 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [日本語](./README-JP.md)
 
-> Инструмент управления шаблонами для организации и перечисления различных проектных шаблонов. Предоставляет единый реестр шаблонных пакетов Trapar Waves с метаданными, обеспечивая быстрый поиск и выбор шаблонов для CLI, React, Vue, LLM и других.
+> Реестр шаблонов, который передаёт CLI Trapar Waves имена и описания всех шаблонов.
 
-![Captain hero](../assets/readme/hero.svg)
+![Captain](../assets/readme/hero.svg)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -86,19 +90,28 @@ console.log(createList);
 └── package.json          # Зависимости и скрипты проекта
 ```
 
-![Supported Templates](../assets/readme/headers/supported-templates.svg)
+## 🧹 Чек-лист
 
-| Шаблон                                 | Описание                                              |
-| -------------------------------------- | ----------------------------------------------------- |
-| `@trapar-waves/cli-template`           | Шаблон разработки CLI                                 |
-| `@trapar-waves/llm-template`           | Шаблон проекта LLM                                    |
-| `@trapar-waves/react-antd-pro`         | Корпоративное приложение React + Ant Design Pro       |
-| `@trapar-waves/react-mantine-tailwind` | React + Mantine + Tailwind UI                         |
-| `@trapar-waves/react-tailwind`         | Стартер React + Tailwind                              |
-| `@trapar-waves/react-tanstack`         | React + TanStack Query/Router                         |
-| `@trapar-waves/react-three-maplibre`   | 3D визуализация карт (Three.js + MapLibre)            |
-| `@trapar-waves/react-visgl-maplibre`   | Геопространственный 3D рендеринг (Deck.gl + MapLibre) |
-| `@trapar-waves/vue-tailwind`           | Стартер Vue 3 + Tailwind                              |
+- [ ] Измените `name` и `description` в `package.json`
+- [ ] Замените заголовок страницы и favicon
+- [ ] Укажите своего правообладателя в `LICENSE`
+- [ ] Удалите `release.yml` (он публикует пакет в npm) и ненужный `pages.yml`
+- [ ] Задайте `BASE_PATH`, если сайт разворачивается по подпути
+- [ ] Удалите демонстрационные данные
+
+## 🧭 Какой шаблон выбрать
+
+| Шаблон | Когда выбирать |
+|---|---|
+| `@trapar-waves/cli-template` | нужен CLI на Node с бандлингом и цветными логами |
+| `@trapar-waves/vue-tailwind` | нужен минимальный каркас Vue 3 |
+| `@trapar-waves/llm-template` | нужно типизированное AI-приложение с тестами |
+| `@trapar-waves/react-antd-pro` | нужен корпоративный каркас админки или дашборда |
+| `@trapar-waves/react-mantine-tailwind` | нужны готовые компоненты Mantine вместе с утилитами Tailwind |
+| `@trapar-waves/react-tailwind` | нужен минимальный каркас React + Tailwind |
+| `@trapar-waves/react-tanstack` | нужны типобезопасный роутинг и кэш серверного состояния |
+| `@trapar-waves/react-three-maplibre` | нужны 3D-карты на MapLibre |
+| `@trapar-waves/react-visgl-maplibre` | нужна масштабная геовизуализация на Deck.gl |
 
 ![Contributing](../assets/readme/headers/contributing.svg)
 
@@ -117,9 +130,15 @@ MIT License © 2025 Trapar Waves
 ## 👤 Автор
 
 - **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
-- **Профиль GitHub:** [Muromi-Rikka](https://github.com/Muromi-Rikka)
+- **Профиль GitHub：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
 ## 🔗 Ссылки
 
-- **Репозиторий:** [https://github.com/Trapar-waves/Captain](https://github.com/Trapar-waves/Captain)
-- **Issues:** [https://github.com/Trapar-waves/Captain/issues](https://github.com/Trapar-waves/Captain/issues)
+- **Репозиторий：** https://github.com/Trapar-waves/Captain
+- **Проблемы：** https://github.com/Trapar-waves/Captain/issues
+- **Сайт：** https://trapar-waves.github.io/website/
+- **Документация：** https://trapar-waves.github.io/website/docs/
+
+---
+
+Название вдохновлено волнами трапар из «Эврики 7» — мы просто делаем шаблоны, которые на них катаются.

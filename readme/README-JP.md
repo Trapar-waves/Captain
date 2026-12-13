@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/captain
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/captain)
@@ -11,9 +15,9 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [Русский язык](./README-RU.md)
 
-> さまざまなプロジェクトテンプレートを整理・一覧表示するテンプレート管理ツール。CLI、React、Vue、LLM などのテンプレートを迅速に発見・選択できるよう、Trapar Waves テンプレートパッケージの統一レジストリとメタデータを提供します。
+> Trapar Waves CLI に各テンプレートの名前と説明を提供するテンプレートレジストリ。
 
-![Captain hero](../assets/readme/hero.svg)
+![Captain](../assets/readme/hero.svg)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -86,19 +90,28 @@ console.log(createList);
 └── package.json          # プロジェクトの依存関係とスクリプト
 ```
 
-![Supported Templates](../assets/readme/headers/supported-templates.svg)
+## 🧹 チェックリスト
 
-| テンプレート                           | 説明                                           |
-| -------------------------------------- | ---------------------------------------------- |
-| `@trapar-waves/cli-template`           | CLI 開発テンプレート                           |
-| `@trapar-waves/llm-template`           | LLM プロジェクトテンプレート                   |
-| `@trapar-waves/react-antd-pro`         | React + Ant Design Pro エンタープライズアプリ  |
-| `@trapar-waves/react-mantine-tailwind` | React + Mantine + Tailwind UI                  |
-| `@trapar-waves/react-tailwind`         | React + Tailwind スターター                    |
-| `@trapar-waves/react-tanstack`         | React + TanStack Query/Router                  |
-| `@trapar-waves/react-three-maplibre`   | 3D マップ可視化（Three.js + MapLibre）         |
-| `@trapar-waves/react-visgl-maplibre`   | 地理空間 3D レンダリング（Deck.gl + MapLibre） |
-| `@trapar-waves/vue-tailwind`           | Vue 3 + Tailwind スターター                    |
+- [ ] `package.json` の `name` と `description` を変更する
+- [ ] ページタイトルと favicon を差し替える
+- [ ] `LICENSE` の著作権者を変更する
+- [ ] `release.yml`（npm へ公開されます）と不要な `pages.yml` を削除する
+- [ ] サブパス配下にデプロイする場合は `BASE_PATH` を設定する
+- [ ] サンプルデータを削除する
+
+## 🧭 どれを選ぶか
+
+| テンプレート | こんなときに |
+|---|---|
+| `@trapar-waves/cli-template` | バンドルと色付きログを備えた Node CLI が欲しい |
+| `@trapar-waves/vue-tailwind` | 最小構成の Vue 3 ベースが欲しい |
+| `@trapar-waves/llm-template` | テスト付きの型安全な AI アプリが欲しい |
+| `@trapar-waves/react-antd-pro` | エンタープライズ向け管理画面の骨組みが欲しい |
+| `@trapar-waves/react-mantine-tailwind` | 既製の Mantine コンポーネントと Tailwind ユーティリティを併用したい |
+| `@trapar-waves/react-tailwind` | 最小構成の React + Tailwind ベースが欲しい |
+| `@trapar-waves/react-tanstack` | 型安全なルーティングとサーバー状態キャッシュが欲しい |
+| `@trapar-waves/react-three-maplibre` | MapLibre 上で 3D マップを描きたい |
+| `@trapar-waves/react-visgl-maplibre` | Deck.gl で大規模な地理空間可視化をしたい |
 
 ![Contributing](../assets/readme/headers/contributing.svg)
 
@@ -116,10 +129,16 @@ MIT License © 2025 Trapar Waves
 
 ## 👤 作者
 
-- **Rikka：** [admin@rikka.cc](mailto:admin@rikka.cc)
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
 - **GitHub プロフィール：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
 ## 🔗 リンク
 
-- **リポジトリ：** [https://github.com/Trapar-waves/Captain](https://github.com/Trapar-waves/Captain)
-- **Issues：** [https://github.com/Trapar-waves/Captain/issues](https://github.com/Trapar-waves/Captain/issues)
+- **リポジトリ：** https://github.com/Trapar-waves/Captain
+- **イシュー：** https://github.com/Trapar-waves/Captain/issues
+- **ウェブサイト：** https://trapar-waves.github.io/website/
+- **ドキュメント：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名前は『エウレカセブン』のトラパー・ウェイヴに由来しています。
