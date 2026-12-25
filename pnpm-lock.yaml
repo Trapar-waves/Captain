@@ -184,7 +184,7 @@ settings:
 overrides:
   tinypool: 2.2.0
   katex: 0.18.2
-  '@antv/l7-maps>maplibre-gl': 5.24.1
+  '@antv/l7-maps>maplibre-gl': 5.24.2
   '@loaders.gl/compression>fflate': 0.8.4
 
 importers:
@@ -4779,8 +4779,8 @@ packages:
     resolution: {integrity: sha512-p8lJFEiqmEQlyv+DQxFAOG/XPWN0Wp7j/Psq93Zywz7qt9CcUKFYDBOoOEKzqe6gudHVJY8/Bhqw6VDpX2lSBg==}
     engines: {node: '>=6.4.0'}
 
-  maplibre-gl@5.24.1:
-    resolution: {integrity: sha512-HyiYBwtsbk3L1n1EPLJHWqdoyMiF80n7tEYXFZyu2m1TjvaNx6KMLiFeDdmszt1/mq2zvsR1TJuX/NMu5BonXQ==}
+  maplibre-gl@5.24.2:
+    resolution: {integrity: sha512-DDk/s+91kHQ7FTz967meLpVdb1+H0g8Sn6izPaT7Mlm2LUcOk+VqcMjiTxoMuWsnvTnrkcIEgDSx7hIVAcqWWQ==}
     engines: {node: '>=16.14.0', npm: '>=8.1.0'}
 
   maplibre-gl@6.23.1:
@@ -6403,7 +6403,7 @@ snapshots:
       eventemitter3: 4.0.7
       gl-matrix: 3.4.4
       mapbox-gl: 1.13.3
-      maplibre-gl: 5.24.1
+      maplibre-gl: 5.24.2
       pmtiles: 2.11.0
       viewport-mercator-project: 6.2.3
 
@@ -11309,7 +11309,7 @@ snapshots:
       tinyqueue: 2.0.3
       vt-pbf: 3.1.3
 
-  maplibre-gl@5.24.1:
+  maplibre-gl@5.24.2:
     dependencies:
       '@mapbox/jsonlint-lines-primitives': 2.0.3
       '@mapbox/point-geometry': 1.1.0
